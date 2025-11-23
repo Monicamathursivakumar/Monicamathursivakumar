@@ -2,7 +2,7 @@
 
 ---
 ### About Me
-I’m a passionate Full Stack Developer (React + Node.js) building user-focused web applications and cloud-backed APIs. I enjoy working on MedTech and health-related projects, participated in Smart India Hackathon Internal  (AyurWell),  multiple college hackathons. I focus on producing clean, maintainable code and shipping features that solve real problems.
+I’m a passionate Full Stack Developer building user-focused web applications and cloud-backed APIs. I enjoy working on MedTech and health-related projects, participated in Smart India Hackathon Internal  (AyurWell),  multiple college hackathons. I focus on producing clean, maintainable code and shipping features that solve real problems.
 
 ---
 
